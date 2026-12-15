@@ -17,7 +17,7 @@ Stage 3 of 7: make the product — a background pack, or a customer's slideshow 
 ### Reference (open only what this task needs)
 - `../_shared/slideshow-production-rules.md` — the order procedure, timing and text rules
 - `../_shared/slideshow-tools-and-templates.md` — builder, title cards, music, checker
-- `../_shared/listing-house-rules.md` — packs: one PDF with the Drive link
+- `../_shared/listing-house-rules.md` — packs: file format, tags and photo counts
 - `memorial-videos.md`, `wedding-pack.md` or `quinceanera-pack.md` — only the line being made
 ### Do NOT load
 - `output/` (this stage's earlier runs)
@@ -28,7 +28,7 @@ Stage 3 of 7: make the product — a background pack, or a customer's slideshow 
 ## Process
 1. `python3 ../_tools/check_inputs.py .` — on "fail", stop and report the missing input. Do not guess around it.
 2. If `check_inputs` printed TO FIX, fix that first.
-3. Video: gom_build v7 (`--intro-only` proof, then full render) with the fitted song. Pack: 59 backgrounds + one PDF with the Drive link.
+3. Video: gom_build v7 (`--intro-only` proof, then full render) with the fitted song. Pack: pack spec per `../_shared/listing-house-rules.md`.
 
 ## Outputs
 - Make one run folder: `output/YYYY-MM-DD-<short-name>/`, and write only there:

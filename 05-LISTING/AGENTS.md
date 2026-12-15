@@ -23,7 +23,7 @@ Stage 5 of 7: put a checked product on Etsy as a DRAFT. Only the owner taps Publ
 
 ## Process
 1. `python3 ../_tools/check_inputs.py .` — on "fail", stop and report the missing input. Do not guess around it.
-2. `etsy-add-listing` skill / PUBLISHER / Claude Duet: photos with alt text, one PDF with the Drive link, 13 tags, AI note, API draft.
+2. `etsy-add-listing` skill / PUBLISHER / Claude Duet: build a checked Etsy draft per `../_shared/listing-house-rules.md`; API draft only — owner publishes.
 3. Verify the draft three times (`etsy_draft.py` verify).
 
 ## Outputs
