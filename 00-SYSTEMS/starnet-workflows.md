@@ -1,3 +1,9 @@
+---
+kind: reference-map
+name: starnet-workflows.md
+verified: 2026-12-15
+---
+
 # starnet-workflows.md — StarNet Workflows
 
 One short map for StarNet workflows. Routine definitions live in `~/.local/share/StarNet/workspaces/cron.jobs.json` (do not hand-edit production config). This file summarizes them for reference.

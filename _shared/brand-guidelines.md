@@ -1,3 +1,9 @@
+---
+kind: shared-rule
+name: brand-guidelines.md
+verified: 2026-12-15
+---
+
 # brand-guidelines.md — Brand Guidelines (canonical home for how the brand looks)
 
 One short map for brand guidelines (rules for how the brand looks and sounds).

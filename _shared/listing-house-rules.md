@@ -1,3 +1,9 @@
+---
+kind: shared-rule
+name: listing-house-rules.md
+verified: 2026-12-15
+---
+
 # listing-house-rules.md — rules for every LiteDesignz listing (canonical home)
 
 Source: ~/starnet/docs/litedesignz/TEAM-SYNC.md (preserved untouched).

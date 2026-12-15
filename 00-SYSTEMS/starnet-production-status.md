@@ -1,3 +1,9 @@
+---
+kind: reference-map
+name: starnet-production-status.md
+verified: 2026-12-15
+---
+
 # starnet-production-status.md — StarNet Production Status
 
 One short map for StarNet production status. This is read-only — do not modify production.

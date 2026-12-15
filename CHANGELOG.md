@@ -1,3 +1,10 @@
+---
+kind: tracking-record
+name: CHANGELOG.md
+verified: 2026-12-15
+scope: knowledge-system
+---
+
 # CHANGELOG.md — dated history of changes to this knowledge system
 
 All entries dated. Original source documents remain untouched in their original locations.

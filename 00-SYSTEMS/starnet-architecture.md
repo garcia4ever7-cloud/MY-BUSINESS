@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: starnet-architecture.md
+verified: 2026-12-15
+scope: station-reference
+---
+
 # starnet-architecture.md — StarNet Architecture
 
 One short map for StarNet architecture. Read this first for any architecture question.

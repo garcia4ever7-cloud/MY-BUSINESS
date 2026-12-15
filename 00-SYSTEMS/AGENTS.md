@@ -1,3 +1,9 @@
+---
+kind: reference-map
+name: 00-SYSTEMS
+verified: 2026-12-15
+---
+
 # AGENTS.md — 00-SYSTEMS (reference, not a pipeline stage)
 
 How the station, the phone and the tools work. Every stage may read one file here when its task needs it. Nothing here

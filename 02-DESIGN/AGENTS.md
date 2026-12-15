@@ -1,3 +1,10 @@
+---
+kind: stage-contract
+name: 02-DESIGN
+stage: 2
+verified: 2026-12-15
+---
+
 # AGENTS.md — 02-DESIGN
 
 Stage 2 of 7: turn the chosen research into a design brief (theme, backgrounds, prompts, title-card style).

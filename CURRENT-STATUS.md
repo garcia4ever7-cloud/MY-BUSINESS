@@ -1,3 +1,10 @@
+---
+kind: tracking-record
+name: CURRENT-STATUS.md
+verified: 2026-12-15
+scope: all-projects
+---
+
 # CURRENT-STATUS.md — verified current condition of each major project
 
 All status verified by reading source files. Nothing was changed, restarted, or spent during this inventory.

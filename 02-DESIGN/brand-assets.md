@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: brand-assets.md
+verified: 2026-12-15
+scope: brand
+---
+
 # brand-assets.md — Brand Assets
 
 One short map for brand assets (logos, brand guidelines, product assets, marketing).

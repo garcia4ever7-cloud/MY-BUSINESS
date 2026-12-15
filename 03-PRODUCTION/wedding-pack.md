@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: wedding-pack.md
+verified: 2026-12-15
+scope: slideshow-production
+---
+
 # wedding-pack.md — Wedding Slideshows (slideshow production)
 
 One short map for wedding slideshow work.

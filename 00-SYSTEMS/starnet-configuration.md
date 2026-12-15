@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: starnet-configuration.md
+verified: 2026-12-15
+scope: station-reference
+---
+
 # starnet-configuration.md — StarNet Configuration Documentation
 
 One short map for StarNet configuration documentation.

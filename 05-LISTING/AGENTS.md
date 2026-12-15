@@ -1,3 +1,10 @@
+---
+kind: stage-contract
+name: 05-LISTING
+stage: 5
+verified: 2026-12-15
+---
+
 # AGENTS.md — 05-LISTING
 
 Stage 5 of 7: put a checked product on Etsy as a DRAFT. Only the owner taps Publish.

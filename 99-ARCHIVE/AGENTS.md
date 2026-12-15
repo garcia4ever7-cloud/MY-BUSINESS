@@ -1,3 +1,10 @@
+---
+kind: stage-contract
+name: 99-ARCHIVE
+stage: archive
+verified: 2026-12-15
+---
+
 # AGENTS.md — 99-ARCHIVE
 
 Archive: superseded documents and history. Not current state; never used as a template.

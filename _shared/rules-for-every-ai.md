@@ -1,3 +1,9 @@
+---
+kind: shared-rule
+name: rules-for-every-ai.md
+verified: 2026-12-15
+---
+
 # rules-for-every-ai.md — rules every AI follows in MY-BUSINESS (canonical home)
 
 1. Read this master map first, then only the file the question needs.

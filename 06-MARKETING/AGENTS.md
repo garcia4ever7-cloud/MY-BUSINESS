@@ -1,3 +1,10 @@
+---
+kind: stage-contract
+name: 06-MARKETING
+stage: 6
+verified: 2026-12-15
+---
+
 # AGENTS.md — 06-MARKETING
 
 Stage 6 of 7: bring buyers to live listings — Pinterest and funeral-home outreach.

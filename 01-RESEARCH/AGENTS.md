@@ -1,3 +1,10 @@
+---
+kind: stage-contract
+name: 01-RESEARCH
+stage: 1
+verified: 2026-12-15
+---
+
 # AGENTS.md — 01-RESEARCH
 
 Stage 1 of 7: decide what to make next (pack theme, product, fix) from evidence.

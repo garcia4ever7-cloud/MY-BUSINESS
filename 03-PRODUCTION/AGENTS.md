@@ -1,3 +1,10 @@
+---
+kind: stage-contract
+name: 03-PRODUCTION
+stage: 3
+verified: 2026-12-15
+---
+
 # AGENTS.md — 03-PRODUCTION
 
 Stage 3 of 7: make the product — a background pack, or a customer's slideshow video.

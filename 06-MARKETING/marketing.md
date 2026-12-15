@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: marketing.md
+verified: 2026-12-15
+scope: marketing
+---
+
 # marketing.md — Marketing
 
 One short map for marketing (Pinterest, outreach, growth).

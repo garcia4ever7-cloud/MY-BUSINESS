@@ -1,3 +1,10 @@
+---
+kind: stage-contract
+name: 04-QUALITY-CHECK
+stage: 4
+verified: 2026-12-15
+---
+
 # AGENTS.md — 04-QUALITY-CHECK
 
 Stage 4 of 7: prove the product is right before anyone sees it. Nothing passes on a guess.

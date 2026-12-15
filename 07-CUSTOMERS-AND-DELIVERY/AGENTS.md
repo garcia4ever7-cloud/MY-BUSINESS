@@ -1,3 +1,10 @@
+---
+kind: stage-contract
+name: 07-CUSTOMERS-AND-DELIVERY
+stage: 7
+verified: 2026-12-15
+---
+
 # AGENTS.md — 07-CUSTOMERS-AND-DELIVERY
 
 Stage 7 of 7: customers — orders in, finished work out, leads kept.

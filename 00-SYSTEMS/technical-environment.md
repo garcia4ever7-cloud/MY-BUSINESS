@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: technical-environment.md
+verified: 2026-12-15
+scope: station-reference
+---
+
 # technical-environment.md — Technical Environment (Termux, Claude Code, OmniRoute)
 
 One short map for the technical environment. Read this first for any setup/environment question.

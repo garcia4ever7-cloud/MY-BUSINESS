@@ -1,3 +1,10 @@
+---
+kind: tracking-record
+name: PROJECT-INDEX.md
+verified: 2026-12-15
+scope: all-projects
+---
+
 # PROJECT-INDEX.md — navigational index of all projects
 
 Verified by reading source files. Original locations preserved; this system references them, does not duplicate them.

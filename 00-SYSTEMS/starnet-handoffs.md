@@ -1,3 +1,9 @@
+---
+kind: reference-map
+name: starnet-handoffs.md
+verified: 2026-12-15
+---
+
 # starnet-handoffs.md — StarNet Handoffs
 
 One short map for StarNet handoff documentation.

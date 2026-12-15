@@ -1,3 +1,9 @@
+---
+kind: master-map
+name: AGENTS.md
+verified: 2026-12-15
+---
+
 # AGENTS.md — MY-BUSINESS map (read this first, then one file)
 
 The owner's businesses (LiteDesignz, NIGHT4CHRIST), slideshow production, StarNet and the phone's tools.

@@ -1,3 +1,9 @@
+---
+kind: shared-rule
+name: slideshow-tools-and-templates.md
+verified: 2026-12-15
+---
+
 # slideshow-tools-and-templates.md — slideshow tools, title cards, music (canonical home)
 
 One short map for slideshow templates, title cards, and production helpers.

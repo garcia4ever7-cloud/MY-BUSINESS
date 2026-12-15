@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: starnet.md
+verified: 2026-12-15
+scope: station-reference
+---
+
 # starnet.md — StarNet agent station
 
 One short map for the StarNet station. Read this first for any StarNet question, then open only the file you need.

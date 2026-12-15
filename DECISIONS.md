@@ -1,3 +1,10 @@
+---
+kind: tracking-record
+name: DECISIONS.md
+verified: 2026-12-15
+scope: all-projects
+---
+
 # DECISIONS.md — important decisions, constraints, and reasons behind them
 
 All decisions verified against source files. Original dates and version numbers preserved.

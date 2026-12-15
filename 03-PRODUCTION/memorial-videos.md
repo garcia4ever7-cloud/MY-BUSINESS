@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: memorial-videos.md
+verified: 2026-12-15
+scope: slideshow-production
+---
+
 # memorial-videos.md — Slideshow Production (Garden of Memories memorial videos)
 
 One short map for the slideshow video production work. Read this first for any slideshow question.

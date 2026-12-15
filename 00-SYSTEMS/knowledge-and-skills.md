@@ -1,3 +1,10 @@
+---
+kind: reference-map
+name: knowledge-and-skills.md
+verified: 2026-12-15
+scope: station-reference
+---
+
 # knowledge-and-skills.md — Knowledge and Workflows
 
 One short map for shared knowledge and workflow documentation.

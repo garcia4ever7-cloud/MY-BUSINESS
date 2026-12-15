@@ -1,3 +1,9 @@
+---
+kind: shared-rule
+name: slideshow-production-rules.md
+verified: 2026-12-15
+---
+
 # slideshow-production-rules.md — how a slideshow order is made (canonical home)
 
 One short map for how slideshow production work is performed.

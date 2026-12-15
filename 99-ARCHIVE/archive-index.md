@@ -1,3 +1,10 @@
+---
+kind: tracking-record
+name: archive-index.md
+verified: 2026-12-15
+scope: archive
+---
+
 # archive-index.md — what is archived and where
 
 One short map for historical records and superseded documents.
