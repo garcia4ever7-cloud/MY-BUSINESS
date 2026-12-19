@@ -28,6 +28,8 @@ BLOCKED — waiting on owner action
    - Source: ~/starnet/docs/litedesignz/TEAM-SYNC.md (Gaps found 2026-12-15)
 
 4. Pinterest pin remakes (Duet/owner)
+   - 2026-12-18: fixed for all coming weeks (worker fixed, 14/14 links checked). Left: this week's Tue/Thu/Sat pins; corrected
+     copies are in Downloads/litedesignz-pinterest-pins/week-of-2026-12-14/fixed (also in litedesignz-for-duet). Swap Saturday's before it posts.
    - Wedding and Sweet 16 pins (week-of-2026-12-14) use memorial images and link to
      4635920575. Remake from each pack's own images; link to 4639672419 / 4640181405.
    - Source: ~/starnet/docs/litedesignz/TEAM-SYNC.md

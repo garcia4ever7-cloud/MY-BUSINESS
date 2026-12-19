@@ -28,7 +28,7 @@ Open issues (from `etsy_draft.py verify`, read-only):
 - Alt text missing on photos of all 5 listings (Duet's job — browser)
 - Memorial pack (4635920575) has 4 photos (aim 5-10); description needs memorial-only text
 - Custom video (4634585355): instant download is a PNG instruction sheet; shop standard is PDF
-- Pinterest pins week-of-2026-12-14: wedding and Sweet 16 pins use memorial images, link to 4635920575 — remake from each pack's own images, link to 4639672419 / 4640181405
+- Pinterest pins: fixed 2026-12-18 — each pack pin links to its own listing and uses its cover photo (weeks 12-21 and 12-28 checked, 14/14). This week's (12-14) Tue/Thu/Sat pins carried the old copy; corrected copies are in that week's fixed subfolder (also in litedesignz-for-duet).
 
 Etsy API: read works; drafts built end-to-end (test draft 4639116000 made 2026-12-12 22:24 PST — owner should delete it on etsy.com; sync now covers active+draft+inactive+expired+sold_out; sync scheduled via cronie every 6h but not scheduled in StarNet cron).
 

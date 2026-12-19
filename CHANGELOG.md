@@ -10,6 +10,16 @@ scope: knowledge-system
 All entries dated. Original source documents remain untouched in their original locations.
 
 ================================================================================
+2026-12-18 — Lead Playbook: Ultra Sales installed (basic); website-only skills moved out; Pinterest fixes (owner-approved)
+================================================================================
+
+- Reviewed champmack.ai/lead-playbook (10 steps, 8 skill packs). Installed only Ultra Sales (step 7) in basic tier, adapted to the
+  phone and the Etsy shop like leads and scale were; reasons for the other seven: 00-SYSTEMS/knowledge-and-skills.md.
+- Moved (not deleted) 7 website-only skills to ~/.claude/skills-removed-20261218/ (RESTORE.md there).
+- Pinterest worker: pack pins link to their own listing and use its cover; quinceañera added, graduation removed; HD 1920x1080
+  copy. Corrected copies of this week's Tue/Thu/Sat pins made.
+
+================================================================================
 2026-12-15 — ICM self-audit and fixes (owner's audit prompt)
 ================================================================================
 

@@ -15,7 +15,7 @@ Marketing strategy and assets for LiteDesignz: Pinterest organic, funeral-home o
 ## Pinterest organic
 - Plan: ~/litedesignz-leads/pinterest/pinterest-plan.md (verdict Test, decision date 2027-03-13)
 - Pins: ~/storage/shared/Download/litedesignz-pinterest-pins/ (6 pins made from 59 backgrounds, $0, checked by eye)
-- Open: remake wedding and Sweet 16 pins from each pack's own images (week-of-2026-12-14 pins used memorial images)
+- 2026-12-18: each pack pin now links to its own listing and uses that listing's cover photo (wedding, Sweet 16, quinceañera; graduation removed); pack copy says HD 1920x1080 (no 4K, no Final Cut). Weeks 12-21 and 12-28 dry-run: 14 of 14 links right. This week's (12-14) Tue/Thu/Sat pins had the old copy; corrected copies are in that week's fixed subfolder.
 
 ## Funeral-home leads
 - The lead list, counts and what the owner still has to do: `../07-CUSTOMERS-AND-DELIVERY/customers-and-leads.md`
@@ -28,6 +28,7 @@ Marketing strategy and assets for LiteDesignz: Pinterest organic, funeral-home o
 ## Growth kit
 - Location: ~/litedesignz-leads/ (private, outside repo)
 - Skills installed: leads, lead-emails, humanizer, outcome, emails, email-writer, email-sender, skill-finder (basic), pinterest-organic, social-media-posts
+- Outbound (Lead Playbook step 7): ultrasales, basic tier, installed 2026-12-18. The playbook check and the skills moved out: `../00-SYSTEMS/knowledge-and-skills.md`
 
 ## Source
 - ~/starnet/handoff.md (12-13 block: growth kit, funeral-home leads, Pinterest, daily prep worker)
