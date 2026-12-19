@@ -29,14 +29,14 @@ Shared knowledge files, workflow documentation, and cross-project reference mate
 - skill-finder (basic), pinterest-organic, social-media-posts — marketing
 - video-editor — ffmpeg guidance
 - watch, learn — video skills
-- ultrasales, sales-finder, sales-emails, sales-writer, sales-sender — the Lead Playbook's Sales skill (step 7), installed 2026-12-18, basic tier: Apify skipped (directory pages, $0), own mailbox not set up yet, no sending domain. Work folder ~/litedesignz-leads/ultrasales-out/funeral-homes-usa (seeded from the 647-home list; same leads.py as the leads skill). Sends nothing without the owner's own approval code.
+- ultrasales, sales-finder, sales-emails, sales-writer, sales-sender — the Lead Playbook's Sales skill (step 7), installed 2026-12-18, basic tier with Apify, mailbox, Instantly and domain skipped ($0). Emails are written to a file; the owner pastes and sends them (no agent sends). Work folder ~/litedesignz-leads/ultrasales-out/funeral-homes-usa, seeded from the funeral-home list (same leads.py as the leads skill); its writer split found 204 of 647 that fit and have an email. Overlaps leads + lead-emails (same job, similar trigger words): keep both or retire one is the owner's call.
 - scale, scale-team, scale-ads, scale-email, scale-social — marketing audit kit (scale ran the 2026-12-17 Etsy audit)
 - spy, spy-scraper, spy-steal, keyword-finder — competitor and search research (built for websites; installed, not yet run here)
 - etsy-rules, starnet-live-health, icm-architect, detox, dream, improve-system, software-factory, 100-repo-evaluation — shop rules, station, housekeeping
 
 ## Lead Playbook check (champmack.ai/lead-playbook, 2026-12-18)
 - Ten steps, eight skill packs (SEO, Blog, Meta Ads, Google Ads, Ultra Sales, Poach, Likes, Stalk), all written for Claude Code on macOS/Windows and all asking for the business's own website.
-- Installed: Ultra Sales (step 7, cold email to businesses), adapted the way leads and scale were: the Etsy shop stands in for a website (~/litedesignz-leads/brain/business-summary.md), Apify skipped, Termux Python. Still from the owner: 3-5 emails they wrote, the offer and next step, the real postal address, and a mailbox login (or paste the emails by hand).
+- Installed: Ultra Sales (step 7, cold email to businesses), adapted the way leads and scale were: the Etsy shop stands in for a website (~/litedesignz-leads/brain/business-summary.md, written 2026-12-13, before the three party packs), Apify skipped, Termux Python. Checked here: setup_check, team plan, email and write splits ($0). Setup stops at its step 1 until the owner confirms the ideal customer and gives 3-5 emails they wrote, the offer and next step, and the real postal address. Sending from the owner's mailbox would be an exception only the owner can grant.
 - Not installed: SEO and Blog (no website of our own to fix or post to); Meta and Google Ads (paid ads; $0 policy); Poach and Likes (they target individual people, competitors' reviewers and social likers; the shop is B2B only); Stalk (follows up leads already emailed, none yet; install it the same way after the first batch). Steps 3 and 4 (reels, Sandcastles) have no skill.
 - Moved out 2026-12-18 (need an own website): seo, page-writer, web, search, search-fixer, search-tracker, scale-seo.
 

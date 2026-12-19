@@ -18,6 +18,8 @@ All entries dated. Original source documents remain untouched in their original 
 - Moved (not deleted) 7 website-only skills to ~/.claude/skills-removed-20261218/ (RESTORE.md there).
 - Pinterest worker: pack pins link to their own listing and use its cover; quinceañera added, graduation removed; HD 1920x1080
   copy. Corrected copies of this week's Tue/Thu/Sat pins made.
+- Same day: Ultra Sales set to write-to-file (mailbox and Instantly skipped) to keep the no-agent-sends rule. lint_pipeline's
+  6 missing-frontmatter failures predate this entry (same list at 9dd3459).
 
 ================================================================================
 2026-12-15 — ICM self-audit and fixes (owner's audit prompt)

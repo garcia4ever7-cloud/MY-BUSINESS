@@ -28,7 +28,7 @@ Marketing strategy and assets for LiteDesignz: Pinterest organic, funeral-home o
 ## Growth kit
 - Location: ~/litedesignz-leads/ (private, outside repo)
 - Skills installed: leads, lead-emails, humanizer, outcome, emails, email-writer, email-sender, skill-finder (basic), pinterest-organic, social-media-posts
-- Outbound (Lead Playbook step 7): ultrasales, basic tier, installed 2026-12-18. The playbook check and the skills moved out: `../00-SYSTEMS/knowledge-and-skills.md`
+- Outbound (Lead Playbook step 7): ultrasales, basic tier, installed 2026-12-18; writes emails to a file, the owner sends by hand. The playbook check and the skills moved out: `../00-SYSTEMS/knowledge-and-skills.md`
 
 ## Source
 - ~/starnet/handoff.md (12-13 block: growth kit, funeral-home leads, Pinterest, daily prep worker)
