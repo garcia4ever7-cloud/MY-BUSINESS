@@ -1,0 +1,22 @@
+{
+  "owner": {
+    "name": "LiteDesignz",
+    "site": "https://www.etsy.com/shop/LiteDesignz",
+    "source": "station records (handoff.md 2026-12-14); not live-verified — Etsy shop page returns 403 to automated readers"
+  },
+  "candidates": [
+    {
+      "name": "Custom Funeral Slideshow Video Memorial",
+      "site": "https://www.etsy.com/listing/4582291650/custom-funeral-slideshow-video-memorial?ref=cart",
+      "where_found": ["owner named"],
+      "kind": "online",
+      "source": "owner message",
+      "live_verified": false
+    }
+  ],
+  "notes": [
+    "Only one competitor named by the owner; no web search available to find more",
+    "rivals.py / signals.py / crawl.py cannot run against Etsy (403 Forbidden)",
+    "Station records do not list specific competitor shops"
+  ]
+}

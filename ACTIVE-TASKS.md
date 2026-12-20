@@ -22,9 +22,10 @@ BLOCKED — waiting on owner action
    - Source: ~/starnet/handoff.md (12-14 block)
 
 3. Etsy shop listing fixes (Duet's job — browser)
-   - Alt text missing on photos of all 5 listings.
-   - Memorial pack 4635920575: 4 photos (aim 5-10); description needs memorial-only text.
-   - Custom video 4634585355: instant download is a PNG; shop standard is PDF.
+   - Alt text missing on photos of all 5 listings — VERIFIED read-only via Etsy API 2026-12-20 (passes on Custom Video 4634585355; fails on Memorial 4635920575, Wedding 4639672419, Quinceañera 4640166209, Sweet 16 4640181405).
+   - Memorial pack 4635920575: 4 photos (aim 5-10); description needs memorial-only text. VERIFIED read-only.
+   - Custom video 4634585355: instant download is a PNG; shop standard is PDF. VERIFIED read-only (file is upload-b904b312abe60a94.pdf).
+   - Live edits (add alt text, remove Sweet 16 photos 10/11, add AI-disclosure line to Sweet 16 description) require updating live listings — `etsy_draft.py` is drafts-only (no updateListing), so this needs the owner's Etsy sign-in/edit on etsy.com or an authorized live edit.
    - Source: ~/starnet/docs/litedesignz/TEAM-SYNC.md (Gaps found 2026-12-15)
 
 4. Pinterest pin remakes (Duet/owner)
@@ -74,6 +75,12 @@ READY — no owner action needed, can proceed when desired
    - Next occasion chosen from SCOUT's evidence (graduation, baby shower, anniversary…).
    - Text only — no images generated, nothing sent to Etsy unattended.
    - Source: ~/starnet/handoff.md (12-14 block, StarNet unattended)
+
+12. LiteDesignz Etsy audit saved to MY-BUSINESS
+    - Read-only live pull via StarNet's Etsy API key ($0 spent, nothing changed on Etsy).
+    - Saved at `05-LISTING/litedesignz-etsy-audit-20261218/`.
+    - Scanned for keys/secrets — clean, public Etsy ids only.
+    - Source: ~/starnet/scale-out/litedesignz-etsy/ (12-18), moved to MY-BUSINESS 2026-12-20.
 
 10. Garden of Memories slideshow — optional fresh 1080p v3 test render
     - The registered 1080p test video is v1 (5:20). A fresh 1080p v3 render (~10 min) has not

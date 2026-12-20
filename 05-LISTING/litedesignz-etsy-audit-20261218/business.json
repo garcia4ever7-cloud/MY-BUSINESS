@@ -1,0 +1,63 @@
+{
+  "name": "LiteDesignz",
+  "site": "https://www.etsy.com/shop/LiteDesignz",
+  "source": "station records (handoff.md 2026-12-14); not live-verified — Etsy shop page returns 403 to automated readers",
+  "type": "shop",
+  "kind": "online",
+  "what": "digital memorial keepsakes and memorial slideshow videos (Garden of Memories flagship line)",
+  "who": "families and funeral-home customers ordering digital printables and slideshow videos",
+  "where": "Etsy shop (LiteDesignz), ships digitally",
+  "different": "Garden of Memories memorial slideshow line; 4K garden backgrounds; text-free art; BT.709 colour; v7 title cards",
+  "searches": [
+    "memorial slideshow video",
+    "funeral slideshow",
+    "garden of memories digital printable",
+    "custom slideshow video",
+    "digital memorial keepsake",
+    "Etsy memorial video",
+    "funeral home tribute video",
+    "digital download memorial"
+  ],
+  "google_rating": null,
+  "google_reviews": null,
+  "live_listings": 5,
+  "drafts": 0,
+  "listing_ids": [
+    "4634585355",
+    "4635920575",
+    "4639672419",
+    "4640166209",
+    "4640181405"
+  ],
+  "listing_prices_usd": {
+    "4634585355": 200.00,
+    "4635920575": 39.99,
+    "4639672419": 39.99,
+    "4640166209": 39.99,
+    "4640181405": 39.99
+  },
+  "listing_titles": {
+    "4634585355": "custom video $200",
+    "4635920575": "memorial pack $39.99",
+    "4639672419": "wedding pack $39.99",
+    "4640166209": "quinceanera pack $39.99",
+    "4640181405": "Sweet 16 pack $39.99"
+  },
+  "etsy_shop_id": 68905930,
+  "etsy_user_id": 1303729356,
+  "shop_text_v2_title": "Garden Floral Digital Keepsakes and Memorial Designs",
+  "images_registered": 137,
+  "litedesignz_images_verified": 59,
+  "alt_text_missing_on_all_listings": true,
+  "notes": [
+    "Etsy API connected (read works): Etsy API key + OAuth token saved; read test passed",
+    "Etsy sync scheduled: cronie 17 */6 * * * (00:17/06:17/12:17/18:17 local)",
+    "PUBLISHER skill 'Etsy draft listings (API)' installed, drafts only",
+    "Chain ebc4f07d = 'LiteDesignz weekly beat' (text-only), Mon 03:00 LA, next 12-21, cap $5, orchestrator grant GONE (blocked)",
+    "BLOCKED: Anthropic credit (12-14 billing error, HTTP 400 'credit balance is too low')",
+    "Funeral-home leads: 647 homes, 450 fit, 204 with public email",
+    "Pinterest plan: 6 pins made from 59 backgrounds",
+    "Daily prep worker ld_worker.py, cron 30 7 * * *",
+    "Open: missing DELIVERABLES cards decision (33 cards); reels next (goal 3)"
+  ]
+}
