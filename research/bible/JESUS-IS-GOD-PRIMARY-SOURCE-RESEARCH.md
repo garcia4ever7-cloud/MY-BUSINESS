@@ -310,3 +310,11 @@ After sufficient research, answer with evidence and explicit uncertainty:
 10. What can be established historically, and what remains a theological judgment?
 
 **Mission statement:** Find the truth about Jesus Christ by following the earliest recoverable evidence, even when it challenges our preferred conclusion.
+
+## 15. Research files and progress (index; dated, newest last)
+
+- **2026-12-23 (phone session, Claude Code):** first sequence item started. John 1:18 textual evidence:
+  [01-manuscripts-and-textual-history.md](01-manuscripts-and-textual-history.md). P66 (200–225, per INTF) verified as
+  reading μονογενης θεος; the critical editions print μονογενὴς θεός, and the Byzantine text (followed by the KJV) has
+  ὁ μονογενὴς υἱός. Confidence moderate, pending P75, 01 and 03. Sources: [SOURCES.md](SOURCES.md).
+- **Next:** finish the John 1:18 witnesses (task list in 01), then John 1:1c.
