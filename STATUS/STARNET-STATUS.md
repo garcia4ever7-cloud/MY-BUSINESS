@@ -2,7 +2,7 @@
 
 Source of truth for ChatGPT and helpers. Kept updated by Claude. No keys or passwords.
 
-Kept up to date by Claude (Claude Duet). Last updated: Thu Dec 24, 2026, ~4:30 AM PT, from a read-only check of all three repos on GitHub. For ChatGPT and any other helper: read this first. It holds no keys, tokens or passwords.
+Kept up to date by Claude (Claude Duet). Last updated: Thu Dec 24, 2026, ~5:20 AM PT (repo heads from the ~4:30 AM PT read-only check of all three repos on GitHub; Dec 22-23 shop details added from Claude's channel notes). For ChatGPT and any other helper: read this first. It holds no keys, tokens or passwords.
 
 ## Mission and priorities
 
@@ -37,7 +37,11 @@ Kept up to date by Claude (Claude Duet). Last updated: Thu Dec 24, 2026, ~4:30 A
 ## Etsy (LiteDesignz)
 
 - 11 active listings (per the Dec 22 handoff): 6 background packs (Memorial, Wedding, Quinceañera, Sweet 16, Engagement, Graduation), the custom video, Graduation signs, Retirement signs, Quinceañera signs, Retirement advice cards.
-- Standing rule: every listing gets its own flowers (flower library `docs/litedesignz/FLOWERS.md` in starnet).
+- Published Dec 22 (from channel notes): Retirement signs 4646150293 ($8.99), Quinceañera signs 4646142668 ($8.99), Retirement advice cards 4646152787 ($4.99).
+- Standing rule: every listing gets its own flowers (flower library `docs/litedesignz/FLOWERS.md` in starnet, about 110 flowers; the no-repeat rule is enforced in code). Dec 22 re-flowering: Retirement listings pastel meadow, Quinceañera fuchsia bougainvillea with Talavera; Graduation unchanged.
+- Prices end in .99 (price rule built Dec 22).
+- Themed slideshow job done Dec 22: 6 theme packs and a theme dropdown on the custom video listing 4634585355. The live update of that listing was sent to the phone session; that it went through is not confirmed here.
+- Higgsfield: about 58 credits left after the Dec 22 re-flowering (other spends on that account were not from StarNet). Not rechecked since.
 - StarNet can draft, update and publish listings, but cannot change the shop logo or banner (Etsy token has no shops_w).
 
 ## LIVE-STREAM
@@ -45,7 +49,7 @@ Kept up to date by Claude (Claude Duet). Last updated: Thu Dec 24, 2026, ~4:30 A
 - Knight memory (`07-LLM/knight-memory/`): whole KJV (exact), 24 objections, GodLogic notes and a 39-video list. The knight always reads 3 files (core rule, persona, theme), can search 16, and looks verses up in the whole KJV. The 14 research notes are all "load: no" for now. The loader stays OFF until go-live.
 - Honest gaps in the research notes: no opponent quoted from their own sources yet (Muslim, Jehovah's Witness, Unitarian, atheist), no Hebrew or Greek text or other translations in the folder, 1 John 5:7 only second-hand.
 - The README's "Where we left off" is still dated Dec 23 and doesn't list the Dec 24 notes.
-- Blender and story: last commits Dec 23 by 7:11 AM PT (clay pass, battle sets, fight pacing, resume note). Blender skills plugin 1.1.0 (10 skills) is in Claude Duet.
+- Blender and story: last commits Dec 23 by 7:11 AM PT (clay pass, battle sets, fight pacing, resume note). Blender skills plugin 1.1.0 (10 skills, adds blender-to-ai-video) is in Claude Duet; a Dec 23 note said its zip still needed the owner's re-upload, so treat the re-upload as unconfirmed. A real Blender install on a cloud machine is still unverified.
 
 ## Bible research (MY-BUSINESS `research/bible/`)
 
@@ -67,3 +71,4 @@ Kept up to date by Claude (Claude Duet). Last updated: Thu Dec 24, 2026, ~4:30 A
 - Dec 21: fallback fix and gate fix live after sidecar restart; Dec 21 handoff committed (f83857b7a); ChatGPT roadmap reordered with Etsy first.
 - Dec 21 ~6:05 AM PT: OpenAI fallback VERIFIED (OK-GPT40-DIRECT, $0.053, commit 83f383d21); weekly chain ebc4f07d ran ok at about $2.26, DESIGNER hit its $1 cap.
 - Dec 24 ~4:30 AM PT: full refresh from a read-only check of all three repos: repo heads, scheduled runs, shop, knight memory, John 1:18 and 1:1c research, owner list.
+- Dec 24 ~5:20 AM PT: added Dec 22-23 details from channel notes (not rechecked live): the three Dec 22 listing IDs and prices, re-flowering, .99 price rule, themed slideshow job, Higgsfield balance, plugin re-upload and cloud Blender both unconfirmed. Whether the Dec 22 StarNet restart happened is not recorded.
